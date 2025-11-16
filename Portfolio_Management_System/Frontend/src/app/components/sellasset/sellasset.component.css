@@ -1,0 +1,10 @@
+th,
+td {
+  width: 120px;
+  border: 1px solid;
+}
+
+table {
+  width: 100%;
+  column-width: 100%;
+}

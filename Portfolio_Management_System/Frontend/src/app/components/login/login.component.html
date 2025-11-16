@@ -1,0 +1,95 @@
+<!-- <div class="container-fluid px-1 px-md-5 px-lg-1 px-xl-5 py-5 mx-auto">
+  <div class="card card0 border-0">
+    <div class="row d-flex">
+      <div class="col-lg-6">
+        <div class="card1 pb-5">
+          <div class="row px-3 justify-content-center mt-4 mb-5 border-line">
+            <img src="https://i.imgur.com/uNGdWHi.png" class="image" />
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <div class="card2 card border-0 px-4 py-5">
+          <form (ngSubmit)="onSubmit()">
+            <div class="row px-3">
+              <label class="mb-1"><h6 class="mb-0 text-sm">Username</h6></label>
+              <input
+                class="mb-4"
+                [(ngModel)]="credentials.username"
+                name="username"
+                type="text"
+                matInput
+                placeholder="Enter a valid username"
+              />
+            </div>
+            <div class="row px-3">
+              <label class="mb-1"><h6 class="mb-0 text-sm">Password</h6></label>
+              <input
+                [(ngModel)]="credentials.password"
+                type="password"
+                name="password"
+                placeholder="Enter password"
+              />
+            </div>
+            <div class="row mb-3 px-3 left-btn">
+              <button type="submit" class="btn btn-blue text-center">
+                Login
+              </button>
+            </div>
+            <div class="row mb-3 px-3 right-btn">
+              <button type="reset" class="btn btn-red text-center">
+                Reset
+              </button>
+            </div>
+          </form>
+          <h2 class="text-center text-danger">{{ msg }}</h2>
+        </div>
+      </div>
+    </div>
+  </div>
+</div> -->
+
+<div
+  class="w-full min-h-screen flex flex-col items-center justify-center bg-slate-800 p-2"
+>
+  <div class="bg-slate-100 rounded-xl shadow-xl flex flex-row items-center">
+    <form
+      (ngSubmit)="onSubmit()"
+      class="flex flex-col text-black w-full items-center p-4 gap-4"
+    >
+      <p class="text-2xl font-semibold">Login</p>
+      <input
+        [(ngModel)]="credentials.username"
+        name="username"
+        type="username"
+        class="p-2 rounded-md w-full ring-2 ring-slate-300 shadow-xl"
+        placeholder="UserName"
+      />
+      <input
+        type="password"
+        name="password"
+        class="p-2 rounded-md w-full ring-2 ring-slate-300 shadow-xl"
+        placeholder="Password"
+        [(ngModel)]="credentials.password"
+      />
+      <button
+        type="submit"
+        class="bg-red-600 hover:bg-red-700 text-white ring-2 ring-red-800 w-full text-center p-2 rounded-md"
+      >
+        Login
+      </button>
+      <button
+        type="reset"
+        class="ring-red-600 hover:ring-red-700 ring-2 w-full text-center p-2 rounded-md"
+      >
+        Reset
+      </button>
+      <h2 class="text-center text-danger">{{ msg }}</h2>
+    </form>
+    <img
+      class="w-60"
+      src="https://i.pinimg.com/originals/6b/1b/22/6b1b22573f9f3d4bba11a9fa5cb45652.png"
+      alt=""
+    />
+  </div>
+</div>

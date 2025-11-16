@@ -1,0 +1,28 @@
+package com.dailymutualfund.modal;
+
+import javax.persistence.Column;
+import javax.persistence.Entity;
+import javax.persistence.GeneratedValue;
+import javax.persistence.GenerationType;
+import javax.persistence.Id;
+import javax.persistence.Table;
+
+import lombok.Data;
+
+@Data
+@Entity
+@Table(name="portfolio_stock_table")
+public class PortfolioMutualFund {
+	
+	@Id
+	@GeneratedValue(strategy = GenerationType.AUTO)
+	private int id;
+	
+	@Column(name="portfolio_id") 
+	private int portfolioId;
+	
+	@Column(name="stock_id")
+	private int mutualId;
+
+}
+

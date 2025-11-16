@@ -1,0 +1,23 @@
+<table class="table-auto w-full text-center">
+  <tr>
+    <td>{{ stock.stockName }}</td>
+    <td>{{ stock.stockCount }}</td>
+    <td>{{ stock.currentPrice }}</td>
+    <!-- <td>
+      <input
+      type="number"
+      min="1"
+      max="{{ stock.stockCount }}"
+      [(ngModel)]="sales.soldUnits"
+      />
+    </td> -->
+    <td>
+      <button
+        class="bg-red-500 ring-1 ring-red-800 px-2 text-center p-1 rounded-md text-xl"
+        (click)="doOperation()"
+      >
+        Sell
+      </button>
+    </td>
+  </tr>
+</table>

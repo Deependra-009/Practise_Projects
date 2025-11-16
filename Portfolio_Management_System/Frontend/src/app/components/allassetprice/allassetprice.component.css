@@ -1,0 +1,9 @@
+th,
+td {
+  border: 1px solid;
+  column-width: auto;
+}
+
+table {
+  width: 100%;
+}

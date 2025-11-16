@@ -1,0 +1,10 @@
+td {
+  width: 120px;
+  border: 1px solid;
+  padding: 4px;
+}
+
+input {
+  width: 100%;
+  color: black;
+}

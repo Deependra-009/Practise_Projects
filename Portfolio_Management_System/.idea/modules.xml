@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/Backend/Authorization-Service/Authorization-Service.iml" filepath="$PROJECT_DIR$/Backend/Authorization-Service/Authorization-Service.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Backend/CalculateNetWorthService/CalculateNetWorthService.iml" filepath="$PROJECT_DIR$/Backend/CalculateNetWorthService/CalculateNetWorthService.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Backend/DailyMutualFundService/DailyMutualFundService.iml" filepath="$PROJECT_DIR$/Backend/DailyMutualFundService/DailyMutualFundService.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Backend/DailySharePriceService/DailySharePriceService.iml" filepath="$PROJECT_DIR$/Backend/DailySharePriceService/DailySharePriceService.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/Portfolio_Management_System_Spring_boot_React.iml" filepath="$PROJECT_DIR$/.idea/Portfolio_Management_System_Spring_boot_React.iml" />
+    </modules>
+  </component>
+</project>

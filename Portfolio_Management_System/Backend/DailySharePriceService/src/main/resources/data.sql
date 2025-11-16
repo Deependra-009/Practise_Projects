@@ -1,0 +1,22 @@
+drop table if exists stocklist;
+create table stocklist(stock_id int primary key, stock_name varchar(100),stock_value double);
+
+insert into stocklist values(51,'Reliance',2377.55);
+insert into stocklist values(52,'Adani Green Ene',2104.75);
+insert into stocklist values(53,'HCL Tech',917.75);
+insert into stocklist values(54,'TCS',3038.75);
+insert into stocklist values(55,'IndusInd Bank',819.05);
+insert into stocklist values(56,'Infosys',1444.45);
+insert into stocklist values(57,'Asian Paints',2941.20);
+insert into stocklist values(58,'Kotak Bank',1742.05);
+insert into stocklist values(59,'JSW Steel',588.60);
+insert into stocklist values(61,'India Hotels Company',244.15);
+insert into stocklist values(62,'Lemon Tree Hotels',63.70);
+insert into stocklist values(63,'GAIL',137.90);
+insert into stocklist values(64,'Tata Power',220.10);
+insert into stocklist values(65,'NMDC',103.10);
+insert into stocklist values(66,'Hindustan Unilever',2476.90);
+insert into stocklist values(67,'ICICI BANK',750.80);
+insert into stocklist values(68,'ITC',291.75);
+insert into stocklist values(69,'Wipro',407.90);
+insert into stocklist values(70,'Axis Bank',669.30);

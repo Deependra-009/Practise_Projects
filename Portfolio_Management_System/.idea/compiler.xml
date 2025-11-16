@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile default="true" name="Default" enabled="true" />
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="DailySharePriceService" />
+        <module name="Authorization-Service" />
+        <module name="DailyMutualFundService" />
+        <module name="CalculateNetWorthService" />
+      </profile>
+    </annotationProcessing>
+    <bytecodeTargetLevel>
+      <module name="Authorization-Service" target="17" />
+      <module name="CalculateNetWorthService" target="17" />
+      <module name="DailyMutualFundService" target="17" />
+      <module name="DailySharePriceService" target="17" />
+    </bytecodeTargetLevel>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="Authorization-Service" options="-parameters" />
+      <module name="CalculateNetWorthService" options="-parameters" />
+      <module name="DailyMutualFundService" options="-parameters" />
+      <module name="DailySharePriceService" options="-parameters" />
+    </option>
+  </component>
+</project>

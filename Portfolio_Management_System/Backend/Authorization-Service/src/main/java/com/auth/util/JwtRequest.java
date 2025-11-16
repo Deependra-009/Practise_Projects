@@ -1,0 +1,12 @@
+package com.auth.util;
+
+import javax.persistence.Id;
+
+import lombok.Data;
+
+@Data
+public class JwtRequest {
+	
+	private String username;
+	private String password;
+}

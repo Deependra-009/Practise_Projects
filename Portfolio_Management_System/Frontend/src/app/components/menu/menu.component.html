@@ -1,0 +1,30 @@
+<div
+  class="w-full h-14 px-8 shadow-xl text-white justify-between flex flex-row items-center p-2 rounded-md bg-slate-700"
+>
+  <p class="text-xl">Portfolio Management System</p>
+  <div class="flex flex-row gap-4 items-center text-xl">
+    <p *ngIf="name" class="text-center text-xl font-semibold">
+      Hey {{ name }} |
+    </p>
+    <div *ngIf="loggedIn" class="flex flex-row gap-4 text-xl">
+      <a routerLink="/dashboard"> Home </a>
+      <a routerLink="/currentprice"> Buy </a>
+      <a routerLink="/sellasset"> Sell </a>
+      <a routerLink="/viewasset"> Portfolio </a>
+    </div>
+    <a
+      *ngIf="!loggedIn"
+      class="bg-green-500 ring-1 ring-green-800 px-2 hover:text-black hover:bg-slate-50 text-center p-1 rounded-md"
+      routerLink="/login"
+    >
+      Login
+    </a>
+    <button
+      *ngIf="loggedIn"
+      (click)="logoutUser()"
+      class="bg-red-500 ring-1 ring-red-800 px-2 text-center p-1 rounded-md"
+    >
+      Logout
+    </button>
+  </div>
+</div>
